@@ -116,6 +116,7 @@ print(BloodPressure.is_valid(94, 148))       # False
 
 ### 어려웠던 점
 
+- 전체적으로 객체에 대한 개념을 이해하는 데 어려움이 있었다.
 - `bmi()`에서 `self.weight_kg`가 아니라 `weight_kg`라고 써서 `NameError`가 났다.
   → `__init__`의 매개변수는 그 안에서만 쓸 수 있다. 다른 메서드에서는 `self.`을 붙여 꺼낸다.
 - `self.patient_id = id`라고 써서 환자 번호 대신 `<built-in function id>`가 출력되었다.
